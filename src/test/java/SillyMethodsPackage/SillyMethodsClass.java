@@ -3,7 +3,7 @@ package SillyMethodsPackage;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-public class SillyMethodsClass {
+public class sillyMethodsClass {
     @Test
     public void testDidGuess42Correctly(){
         SillyMethods sillyMethods = new SillyMethods();
